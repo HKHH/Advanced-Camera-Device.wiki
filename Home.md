@@ -1,0 +1,3 @@
+# Advanced Camera Device Operating System
+
+The Advanced Camera Device is a camera control and a mobile data storage as a backup system for home and away. The Advanced Camera Device, called ACD-1 for short, is a smart device that connects to your camera via USB. Power is supplied by a power bank of your choice. Most will take your mobile with you on vacation. With the phone charger can also charge the power bank or provide the Advanced Camera Device with power.
